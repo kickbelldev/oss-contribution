@@ -2,17 +2,20 @@
 
 ## PRs
 
+### zed-industries/gpui
+- [gpui: Add `MenuRole` for localized Window and Services menus #1289](https://github.com/zed-industries/gpui/pull/1289)
+
 ### zed-industries/zed
 - [git_ui: Add file and folder icons to the Git panel#51000](https://github.com/zed-industries/zed/pull/51000)
 
-### affaan-m/everything-claude-code
-- [fix(skills): add missing name frontmatter for search-first](https://github.com/affaan-m/everything-claude-code/pull/266)
+### affaan-m/ECC
+- [fix(skills): add missing name frontmatter for search-first #266](https://github.com/affaan-m/ECC/pull/266)
 
 ### TanStack/query
 - [test(vue-query): add test and improve typing #8103](https://github.com/TanStack/query/pull/8103)
 
 ### BaekjoonHub/BaekjoonHub
-- [fix: 프로그래머스 문제 타이틀 HTML 구조 변화 대응 #230](https://github.com/BaekjoonHub/BaekjoonHub/pull/288)
+- [fix: 프로그래머스 문제 타이틀 HTML 구조 변화 대응 #230](https://github.com/BaekjoonHub/BaekjoonHub/pull/230)
 - [docs: README.md 개선 #288](https://github.com/BaekjoonHub/BaekjoonHub/pull/288)
 
 ### vercel/next.js
@@ -27,6 +30,9 @@
 ### lynx-family/lynx-website
 - [docs: update links in scrolling guide to English version #80](https://github.com/lynx-family/lynx-website/pull/80)
 - [fix: enhance type safety in lynx-compat-data #90](https://github.com/lynx-family/lynx-website/pull/90)
+
+### alexpate/awesome-design-systems
+- [Add Korea Design System #328](https://github.com/alexpate/awesome-design-systems/pull/328)
 
 ### react-navigation
 - [fix: update pointerEvents handling to prevent deprecation warnings #12489](https://github.com/react-navigation/react-navigation/pull/12489)
